@@ -1,0 +1,9 @@
+<div class="app-shell" *ngIf="isAuthenticated(); else loginOnly">
+  <app-navigation></app-navigation>
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>
+<ng-template #loginOnly>
+  <router-outlet />
+</ng-template>
